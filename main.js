@@ -5,12 +5,46 @@
 
 document.addEventListener('DOMContentLoaded', () => {
     initAntigravityRipple();
+    initProfile3DEmblem();
     initNavbarAndDrawer();
     initRoleTabs();
     initExperienceFilters();
     initCertFilters();
     initCopyButtons();
 });
+
+function initProfile3DEmblem() {
+    const stage = document.getElementById('profile3dStage');
+    const card = document.getElementById('profile3dCard');
+    if (!stage || !card) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    const applyTilt = (clientX, clientY) => {
+        const rect = stage.getBoundingClientRect();
+        const x = (clientX - rect.left) / rect.width;
+        const y = (clientY - rect.top) / rect.height;
+        const clampedX = Math.max(0, Math.min(1, x));
+        const clampedY = Math.max(0, Math.min(1, y));
+        const rotateY = (clampedX - 0.5) * 24;
+        const rotateX = (0.5 - clampedY) * 20;
+        card.style.transform = `rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) scale3d(1.03, 1.03, 1.03)`;
+        card.style.setProperty('--glare-x', `${(clampedX * 100).toFixed(1)}%`);
+        card.style.setProperty('--glare-y', `${(clampedY * 100).toFixed(1)}%`);
+    };
+
+    const resetTilt = () => {
+        card.style.transform = 'rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)';
+    };
+
+    stage.addEventListener('mousemove', (e) => applyTilt(e.clientX, e.clientY), { passive: true });
+    stage.addEventListener('mouseleave', resetTilt);
+    stage.addEventListener('touchmove', (e) => {
+        if (e.touches && e.touches[0]) {
+            applyTilt(e.touches[0].clientX, e.touches[0].clientY);
+        }
+    }, { passive: true });
+    stage.addEventListener('touchend', resetTilt);
+}
 
 function initAntigravityRipple() {
     const canvas = document.getElementById('antigravity-canvas');
