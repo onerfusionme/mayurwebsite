@@ -818,18 +818,44 @@ img {
     display: none;
 }
 
-.cert-badge {
-    width: 44px;
-    height: 44px;
-    border-radius: 12px;
-    background: var(--bg-dark);
-    color: #ffffff;
-    font-size: 0.72rem;
-    font-weight: 800;
+.cert-logo {
+    width: 48px;
+    height: 48px;
+    border-radius: 13px;
+    background: #ffffff;
+    border: 1px solid rgba(15, 23, 42, 0.1);
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
     display: inline-flex;
     align-items: center;
     justify-content: center;
     flex-shrink: 0;
+    padding: 8px;
+}
+
+.cert-logo svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.cert-logo-dark {
+    background: #032d42;
+    border-color: rgba(3, 45, 66, 0.25);
+}
+
+.cert-logo-vandy {
+    background: #121317;
+    border-color: rgba(207, 174, 112, 0.45);
+}
+
+.cert-logo-iima {
+    background: #7c1d26;
+    border-color: rgba(124, 29, 38, 0.25);
+}
+
+.cert-logo-umd {
+    background: #e21833;
+    border-color: rgba(226, 24, 51, 0.25);
 }
 
 .cert-card h3 {
