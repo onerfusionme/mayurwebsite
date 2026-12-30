@@ -1,0 +1,13 @@
+# Mayur More — Technology Leader, Solution Architect & HealthTech Founder
+
+> Executive portfolio of Mayur More (MBA, MCA, M.Sc. CS) — 15+ years across Project Management, Product Management, Solution Architecture, Cloud Infrastructure, Enterprise ERP/HIMS, and Healthcare AI; Founder & Product Architect of CommUnity Health Tech (FAP Pro & MCMS Pro).
+
+## Flagship Ventures & Products
+- FAP Pro (https://fappro.in): AI-powered NMC CBME Family Adoption Programme SaaS for MBBS Medical Colleges
+- MCMS Pro (https://mcms.fappro.in): 12-Suite Medical Camp, NHM/NUHM ASHA Portal & Hospital Referral OS
+- Live Production SaaS: https://app.fappro.in
+
+## Links
+- Portfolio: https://onerfusionme.github.io/mayurwebsite/
+- LinkedIn: https://www.linkedin.com/in/mayur-more-b2ba4985/
+- Contact: mayur.upsc@gmail.com | hello@fappro.in
